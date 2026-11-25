@@ -128,3 +128,10 @@ fi
 # >>> Codex installer >>>
 export PATH="/home/daniel/.local/bin:$PATH"
 # <<< Codex installer <<<
+
+# bun completions
+[ -s "/home/daniel/.bun/_bun" ] && source "/home/daniel/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
