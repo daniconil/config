@@ -76,6 +76,5 @@ cp .zshrc ~/
 
 ## Notas
 
-- El repo es **privado**.
 - `sync.sh` solo hace commit si detecta cambios (`git diff --quiet`).
 - Los cambios en `autorouter.json` se aplican en Pi con `/reload` (sin reiniciar la sesión).
