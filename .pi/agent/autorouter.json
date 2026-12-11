@@ -10,8 +10,8 @@
       "thinkingLevel": "off"
     },
     "MEDIUM": {
-      "model": "openai/gpt-6.1-terra",
-      "thinkingLevel": "medium"
+      "model": "openai/gpt-6.2-sol",
+      "thinkingLevel": "low"
     },
     "COMPLEX": {
       "model": "openai/gpt-6.2-sol",
@@ -23,8 +23,8 @@
     }
   },
   "keywordTierRules": [
-    { "keywords": ["usa fallback simple", "fallback/simple", "usa luna", "gpt-6-luna", "rápido", "velocidad", "simple"], "tier": "SIMPLE" },
-    { "keywords": ["usa terra", "gpt-6.1-terra", "gpt-6.1 terra", "usa openai terra", "razonamiento medio", "medium"], "tier": "MEDIUM" },
+    { "keywords": ["usa fallback simple", "fallback/simple", "rápido", "velocidad", "simple"], "tier": "SIMPLE" },
+    { "keywords": ["razonamiento medio", "medium"], "tier": "MEDIUM" },
     { "keywords": ["usa sol", "gpt-6.2-sol", "gpt-6.2 sol", "usa gpt-6.2 sol", "razonamiento alto", "usa openai sol", "high"], "tier": "COMPLEX" },
     { "keywords": ["usa sol max", "gpt-6.2-sol max", "gpt-6.2 sol max", "máxima potencia", "razonamiento máximo", "auditoría de seguridad", "analiza exhaustivamente", "legal", "jurídico", "max"], "tier": "REASONING" },
     { "keywords": ["refactorización profunda"], "tier": "COMPLEX" }

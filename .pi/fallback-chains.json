@@ -1,7 +1,6 @@
 {
   "simple": [
-    "deepseek-ai/deepseek-flash",
-    "github-copilot/gpt-6-luna",
-    "nvidia/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    "nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "openai/gpt-6-luna"
   ]
 }
